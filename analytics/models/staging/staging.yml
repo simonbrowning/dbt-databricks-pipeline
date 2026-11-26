@@ -30,6 +30,16 @@ models:
         description: Raw relative posted time ('10 hours ago'), kept unparsed - search_date carries the time axis; parsing it is a supporter exercise.
       - name: job_salary
         description: Raw salary text, unparsed for now.
+      - name: salary_min
+        description: The lower band of the salary
+      - name: salary_max
+        description: THe higher band of the salary
+      - name: salary_avg
+        description: the average salary based on the bands
+      - name: salary_period
+        description: the timeframe of the advertised salary
+      - name: salary_currency
+        description: Currency of advertised role
       - name: has_health_insurance
         description: Post list Health Insurance in its extnesions raw
       - name: has_paid_time_off
